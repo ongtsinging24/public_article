@@ -64,3 +64,56 @@
 
 週報指出 forward IV 在 12/15、12/18 各有 4–8 點缺口，市場可能低估事件風險（`13-12-2026_sg_weekly.md:69`）。12/15 實際跌 1.3%，加上本週還有 OPEX＋再平衡＋BoJ，這條警告依然有效。
 
+## S_2｜AUTO FN_TREND 22:08
+
+## S_2
+
+**TL;DR**
+- **SG 的判斷第三次改版，這次也承認之前判斷不好。** 12/16 AM 原文寫自己「上週喊 6,800s、週一又改成 7k 支撐，clearly not the best call」（`16-12-2026_founders_AM.md:36`）。新說法是「7k 是 OPEX 前的 gamma black hole，讀作週五前的 fair value」（`:32`）。Banner 還是 12/14 那版，沒更新（`:19-24`）。所以 07:08 S_1 判讀的「OPEX 前下測 6,800」要降級：從主路徑改成作廢路徑。主路徑改為**在 6,894 與 7,000 之間被磁吸，偏向往 7,000 回測**。盤前 ES +50bps、NQ +110bps（`:28`，as-of 07:00 ET＝20:00 TPE，FN 自報，不是我方取價）。
+- **波動率不認同這段下跌，這點和週報的解讀方向相反。** 根據 FN（`:36,40`）：週一以來 SPX 跌了 2–3%，fixed-strike vol 反而下降；1 個月 RV 27%，VIX 約 24–25，IV 對 RV 持平甚至偏負；SPX 收盤已跌破 11/20 低點，但 VIX 只有 24、VVIX 105，11/20 當時是 VIX 約 30、VVIX +140。週報把「跌了 vol 不漲」讀成「還沒 capitulation，durable low 未成」（`13-12-2026_sg_weekly.md:41-45`），FN 則讀成「vol 不在乎這波賣壓」。**我方採用 FN 的讀法**，理由是最新來源優先，而且多一筆 VIX 到期的機械性解釋，見 S_2_2。這條判讀的作廢條件是：VIX 到期後 vol 和現貨同步，往「跌、vol 升」那個方向走，而且 SPX 收盤破 6,800。
+
+**縮寫對照**
+- FN = Founder's Note (SG 平日 AM／PM 筆記)
+- OPEX = Options Expiration (期權到期；12/18 三巫＋指數再平衡)
+- ES / NQ = E-mini S&P 500 / E-mini Nasdaq-100 期貨
+- MNQ / MES = Micro E-mini Nasdaq-100 / S&P 500 期貨
+- KGS = Key Gamma Strike (SG 關鍵 gamma 履約價)
+- PW = Put Wall (SG 最大 put gamma 履約價)
+- IV / RV = Implied / Realized Volatility (隱含／已實現波動率)
+- VVIX = VIX 的波動率指數
+- OI = Open Interest (未平倉量)
+- DTE = Days To Expiration (距到期天數)
+- ER = Earnings Report (財報)
+- BoJ = Bank of Japan (日本央行)
+
+### S_2_1 跨日觀點軌跡（接續 S_1_1 的表）
+
+| 日期 | 來源 | SG 主判 | 收盤／盤前（FN 自報） | 判讀 |
+|---|---|---|---|---|
+| 12/13 週報 | `13-12-2026_sg_weekly.md:45-49` | durable low 未成，washout 約 6,800，Risk Pivot 7,200 | 12/11 收 7,066 | 偏空 |
+| 12/14 AM | `14-12-2026_founders_AM.md`（S_1_1 已引） | 翻多：7k 是 12 月底 | — | 多 |
+| 12/15 PM | `15-12-2026_founders_PM.md:36` | 收在 PW/KGS 7,000 下方 | **6,894** | 7k 底失守 |
+| **12/16 AM** | `16-12-2026_founders_AM.md:32,36,44` | **自認判斷失準**；7k 改稱「gamma 黑洞＝OPEX 前 fair value」；VIX 到期後 vol 可能和現貨重新同步 | 盤前 ES +0.5%、NQ +1.1% | **改讀成「磁吸」，不再說是「底」** |
+
+**這次新增的東西：**
+1. **SG 的定位從「支撐」改成「磁吸」。** 「底」是有方向的說法。「fair value」意思是 OPEX 前價格會被吸往 7,000，上下都可能。SG 從 7,000 下方往上看時，7,000 是磁吸目標而不是支撐，所以 S_1 寫的「7,000 已由支撐轉壓力」要修正成「7,000 是 OPEX 前的吸附點」。
+
+- SPX **收盤 ≥ 7,000**：磁吸完成，SG 的「OPEX 後賣 vol，下週推升，12/31 pin 7,250（約 6 萬口）」劇本重新成立（`16-12-2026_founders_AM.md:32`）。
+- SPX **收盤 < 6,800**：週報的 washout 錨失守，FN 的「vol 不在乎」讀法被證偽，回到 S_1 的作廢路徑。
+
+### S_2_2 結構層：VIX 到期與 OPEX 後的 gamma 地形
+
+- **OPEX 後 gamma 地形上移。** Banner 寫 gamma 在 <6,600 為正、<6,900 近乎持平（`:19`）。12/16 AM 補充：扣掉週五 OPEX 後，gamma 在 **6,750** 就轉正（`:32`）。換句話說，**12/18 之後下方的緩衝區從 6,600 上移到 6,750**，dealer 在 6,750 以下會變成接盤方。6,800（週報 washout 錨）和 6,750（OPEX 後正 gamma 起點）之間只差 50 點，這段就是 12/31 保護 put spread 的下緣錨。
+- **IV 和 RV 的落差。** 根據 FN：1 個月 RV 27%，VIX 約 24（`:36,40`）。5 日 RV 原文寫「2-%」，看起來是筆誤（缺一位數），**不引用**。週報在 12/13 也指出 ATM IV 19% 對比 1 個月 RV 28%，「options risk premium appears inexpensive」（`13-12-2026_sg_weekly.md:71`）。兩份來源都是同一個方向：**IV 相對 RV 偏低，對買保護有利**。
+
+### S_2_3 前瞻層：事件日曆（只列新增或變動的項目，其餘見 S_1_3）
+
+| 日期 | 事件 | 新註記 |
+|---|---|---|
+| 12/16 22:30 TPE | VIX 到期 | 約 85% 或超過 92% 的 VIX OI 歸零，到期後 vol 可能重新和現貨同步（`16-12-2026_founders_AM.md:44`） |
+| 12/17 | MU ER、BoJ、Claims | 沒有變動 |
+| 12/18 | 三巫 OPEX | 7,000 是 OPEX 前的磁吸點（`:32`） |
+| 12/18 之後 | gamma 地形 | 6,750 以下轉正 gamma（`:32`） |
+| 12/24 / 12/25 | 半日市 / 休市 | 見 banner `:14-15` |
+| 12/31 | 年底 OPEX | 7,250 附近約 6 萬口到期，SG 說可能是天花板（「cauterized」，`:32`） |
+
