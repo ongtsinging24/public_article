@@ -10,7 +10,6 @@
 > **判定**：
 > (1) **法案（S_1）✅**：表態屬實，尚未簽；反制力度是觀點。
 > (2) **QQQ（S_2）✅（位置）／⚪（觀點）**。
-> (3) **個股（S_3）✅／⚠️**：價位與我方自算大多吻合；伯里、台積電期權兩段說重了。
 > (4) **TS Lombard（S_4）✅**：轉述正確，他自己不採信。
 
 - 博主: **宝哥职业股民**（@super_trader）。前卡 [[digest_BaoGe_1223-spcx250b-ok-truce710-ok-supply2t-loose-mu40-no]]。來源 https://www.youtube.com/watch?v=JgOvB7LHxoU（26.2 分鐘，yt-caption）。
